@@ -1,0 +1,1 @@
+async function e(){let e=Error(`Kulak modeli yüklenemedi.`);throw e.name=`SahneHatasi`,e.kod=`model-yok`,e}export{e as kulakYukle};
